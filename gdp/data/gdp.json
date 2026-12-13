@@ -1,7 +1,7 @@
 {
  "description": "India's GDP and national accounts from MoSPI, with the Union Budget's GDP assumption and published forecasts.",
  "units": "₹ crore for levels; ₹ for per-person figures (per_person); % for growth rates. 'cur' = current prices (nominal), 'con' = constant prices of the base year (real).",
- "generated_at": "2026-12-06T02:02:44+00:00",
+ "generated_at": "2026-12-13T09:03:01+00:00",
  "series": {
   "2011-12": "Base year 2011-12, released January 2015 and replaced in February 2026. Annual figures at every estimate stage.",
   "2011-12-back": "1950-51 to 2011-12 recomputed on the 2011-12 base by MoSPI (one estimate per year).",
@@ -2963,8 +2963,8 @@
        }
       },
       "net_taxes": {
-       "cur": 1310597.0,
-       "con": 1086552.0
+       "cur": 964057.0,
+       "con": 799253.0
       },
       "gdp": {
        "cur": 12653762.0,
@@ -3094,8 +3094,8 @@
        }
       },
       "net_taxes": {
-       "cur": 1329750.0,
-       "con": 1096164.0
+       "cur": 990968.0,
+       "con": 816894.0
       },
       "gdp": {
        "cur": 12541208.0,
@@ -4382,8 +4382,8 @@
        }
       },
       "net_taxes": {
-       "cur": 1643688.0,
-       "con": 1193486.0
+       "cur": 1314886.0,
+       "con": 913383.0
       },
       "gdp": {
        "cur": 13567192.0,
@@ -4513,8 +4513,8 @@
        }
       },
       "net_taxes": {
-       "cur": 1612197.0,
-       "con": 1190986.0
+       "cur": 1296676.0,
+       "con": 923058.0
       },
       "gdp": {
        "cur": 13576086.0,

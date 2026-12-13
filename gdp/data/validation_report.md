@@ -96,9 +96,6 @@ National and state accounts (MoSPI), the Union Budget's GDP assumption and publi
 ## ✅ Accounting identities hold in every estimate
 2359 checks, 0 failures.
 
-- Allowed (8): In MoSPI's API, net taxes on products for the First Advance and Provisional Estimates of 2014-15 and 2015-16 do not equal GDP minus GVA from the same release. GDP and GVA are the published headline figures (the February 2015 release put 2014-15 real GVA at ₹98.58 lakh crore, as here), so they are shown; net taxes for these four releases are not used. Cases:
-  - 2011-12 series, 2014-15, AE1, current prices: GDP = GVA + net taxes on products — printed 12,653,762, parts give 13,000,302 (-346,540)
-  - and 7 more
 - Allowed (507): MoSPI's back series links each industry's older figures to the 2011-12 base separately, so before 2004-05 the industries do not add up exactly to total GVA (about 5% apart in 1950-51, 0.3% in 2000-01), nor the sub-industries to their industry (up to about 19% for transport's parts in the 1950s); both are exact from 2004-05, where the back series was recompiled in full. Industry shares on the site for these years are shares of the sum of industries. Cases:
   - 2011-12-back series, 1950-51, BACK, current prices: finer industries = total GVA (where groups are not published) — printed 9,809, parts give 10,280 (-471)
   - and 506 more

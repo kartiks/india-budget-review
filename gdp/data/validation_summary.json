@@ -2,7 +2,7 @@
  "result": "PASSED",
  "checks": 59052,
  "failures": 0,
- "allowed": 548,
+ "allowed": 540,
  "sections": [
   {
    "title": "Every published row is understood",
@@ -20,12 +20,8 @@
    "title": "Accounting identities hold in every estimate",
    "checks": 2359,
    "failures": 0,
-   "allowed": 515,
+   "allowed": 507,
    "allowed_reasons": [
-    {
-     "reason": "In MoSPI's API, net taxes on products for the First Advance and Provisional Estimates of 2014-15 and 2015-16 do not equal GDP minus GVA from the same release. GDP and GVA are the published headline figures (the February 2015 release put 2014-15 real GVA at ₹98.58 lakh crore, as here), so they are shown; net taxes for these four releases are not used.",
-     "cases": 8
-    },
     {
      "reason": "MoSPI's back series links each industry's older figures to the 2011-12 base separately, so before 2004-05 the industries do not add up exactly to total GVA (about 5% apart in 1950-51, 0.3% in 2000-01), nor the sub-industries to their industry (up to about 19% for transport's parts in the 1950s); both are exact from 2004-05, where the back series was recompiled in full. Industry shares on the site for these years are shares of the sum of industries.",
      "cases": 507
@@ -185,8 +181,8 @@
   }
  ],
  "files": {
-  "gdp.json": "5fbe66897f749518ef42b972f118e091880e4e0aab6071cc5ac38d4498983133",
-  "national_accounts.csv": "b7da1e2436300ba298c895b91eb2e5fafc0b44a11bd4247fd818263c3d84f795",
+  "gdp.json": "3e851fec70ea51bb704a7ab39e6134cf86dd90341df01a3d9dc941d0666ad8e5",
+  "national_accounts.csv": "3306df82df0f6407a0e01e2f6b92b15b3731a0936caebcf0a25fece78fb646e3",
   "per_person.csv": "b9be391fb51e043b516a5981810bbf652c60d8b724f5906a89fa3717d5a3f783",
   "state_accounts.csv": "573e0eaa1f244fa1787d2da4f0f5e56a7faa77f96593d5339cae050aee311396",
   "states.json": "756c8cbb58e1151b780222f7aa49753c0c7c7c87d8580a05175d9835cd5f3559"
